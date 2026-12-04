@@ -1,0 +1,1 @@
+Place authenticated JSON endpoints here. Every endpoint must call require_login()/require_admin(), use prepared statements, and escape output.
