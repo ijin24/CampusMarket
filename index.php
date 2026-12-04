@@ -1,0 +1,4 @@
+<?php require 'includes/header.php'; ?>
+<section class="hero"><span class="eyebrow">STUDENT-ONLY MARKETPLACE</span><h1>Buy, sell, and reuse<br>within your campus.</h1><p>CampusMarket connects students who want to buy or sell secondhand items and school supplies.</p><div class="actions"><a class="btn" href="register.php">Create account</a><a class="btn secondary" href="login.php">Log in</a></div></section>
+<section class="grid"><article class="panel"><h2>Buy</h2><p>Find useful school supplies and pre-loved items from fellow students.</p></article><article class="panel"><h2>Sell</h2><p>Give your items a second life by offering them to the campus community.</p></article><article class="panel"><h2>Stay secure</h2><p>Email verification, protected accounts, and security monitoring help protect student users.</p></article></section>
+<?php require 'includes/footer.php'; ?>
