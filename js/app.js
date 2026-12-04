@@ -1,0 +1,1 @@
+// Client-side checks improve usability only. PHP repeats every important validation.
