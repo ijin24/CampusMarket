@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/../includes/bootstrap.php'; require_login(); $s=$pdo->prepare("SELECT first_name,role,program_course,year_level,marketplace_role FROM users WHERE id=?");$s->execute([$_SESSION['user_id']]);$u=$s->fetch(); require __DIR__.'/../includes/header.php'; ?>
+<div class="panel"><h1>Welcome, <?=e($u['first_name'])?>!</h1><p>CampusMarket student dashboard.</p><p><b>Program:</b> <?=e($u['program_course'])?> | <b>Year:</b> <?=e($u['year_level'])?> | <b>Marketplace role:</b> <?=e($u['marketplace_role'])?></p><p>Marketplace product listing, cart, orders and seller management can be added as the next module.</p></div>
+<?php require __DIR__.'/../includes/footer.php'; ?>
