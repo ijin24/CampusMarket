@@ -1,0 +1,1 @@
+</main><footer>© 2026 CampusMarket. All rights reserved.</footer></body></html>
